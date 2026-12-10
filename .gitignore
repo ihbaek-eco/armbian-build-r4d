@@ -16,7 +16,10 @@ ubuntu-*-cloudimg-console.log
 /output/
 /cache/
 /*userpatches*/
-/userpatches
+# The directory is ignored above. Re-include only the local kernel Docker config.
+!/userpatches/
+/userpatches/**
+!/userpatches/config-local-kernel.conf.sh
 
 ### General annoyances ###
 .DS_Store
